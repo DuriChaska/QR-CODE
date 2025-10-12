@@ -17,7 +17,7 @@ Agrega aquí una **captura de pantalla** del resultado final de tu componente.
 
 ### 🔗 Enlaces del proyecto
 
-- **Repositorio en GitHub:** [Agrega aquí la URL de tu repositorio](https://github.com/DuriChaska/QR-CODE)
+- **Repositorio en GitHub:** [Agregahttps://github.com/DuriChaska/QR-CODE](https://github.com/DuriChaska/QR-CODE)
 - **Sitio desplegado (opcional):** [Agrega aquí la URL del proyecto desplegado, si usaste Vercel o Netlify](https://)
 
 ---
